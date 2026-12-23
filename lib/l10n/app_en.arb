@@ -1,0 +1,7 @@
+{
+  "hello": "Hello!",
+  "welcome": "Welcome {name}!",
+  "french": "French",
+  "english": "English",
+  "verifyAcc":"Check your account"
+}
